@@ -1,0 +1,19 @@
+{
+  "name": "create-amit-expressjs-template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "create-amit-expressjs-template": "index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "ora": "^9.4.0",
+    "tiged": "^2.12.7"
+  }
+}
